@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Lab07 — Форма з усіма елементами</title>
+</head>
+<body>
+  <h2>Форма, що демонструє всі типи елементів</h2>
+
+  <form action="ShelegedaLab7.htm" method="post" target="_blank" enctype="multipart/form-data">
+    <h3>Текстове поле</h3>
+    <label>Ім'я: <input type="text" name="fullname" value="" size="40" maxlength="100"></label>
+
+    <h3>Пароль</h3>
+    <label>Пароль: <input type="password" name="pwd" size="20" maxlength="20"></label>
+
+    <h3>Текстова область</h3>
+    <textarea name="bio" cols="60" rows="5" wrap="soft" placeholder="Напишіть кілька слів про себе..."></textarea>
+
+    <h3>Поле списку (select)</h3>
+    <label>Країна:
+      <select name="country" size="1">
+        <option value="ua" selected>Україна</option>
+        <option value="pl">Польща</option>
+        <option value="de">Німеччина</option>
+        <option value="us">США</option>
+      </select>
+    </label>
+
+    <h3>Список з можливістю вибору декількох</h3>
+    <label>Хобі:
+      <select name="hobbies" multiple size="4">
+        <option value="reading">Читання</option>
+        <option value="coding">Кодування</option>
+        <option value="sports">Спорт</option>
+        <option value="music">Музика</option>
+      </select>
+    </label>
+
+    <h3>Прапорці </h3>
+    <label><input type="checkbox" name="html" value="HTML" > HTML</label><br>
+    <label><input type="checkbox" name="js" value="JavaScript"> JavaScript</label><br>
+    <label><input type="checkbox" name="sql" value="SQL"> SQL</label><br>
+
+    <h3>Радіокнопки </h3>
+    <label><input type="radio" name="study_mode" value="fulltime" > Денна</label>
+    <label><input type="radio" name="study_mode" value="extramural"> Заочна</label>
+
+    <h3>Файли</h3>
+    <input type="file" name="resume" size="50" accept=".pdf,.doc,.docx">
+
+    <h3>Кнопки</h3>
+    <input type="reset" value="Очистити">
+    <input type="submit" value="Відправити">
+
+  </form>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Lab07 — Форма замовлення</title>
+</head>
+<body>
+  <h2>Форма для замовлення товару</h2>
+
+  <form action="ShelegedaLab7.htm" method="post" target="_blank">
+    <p>
+      <label>Номер банківського рахунку: <input type="text" name="bank_acc" placeholder="1111 1111 1111 1111" size="30"></label>
+    </p>
+
+    <p>
+      <label>Особистий номер користувача: <input type="text" name="user_id" size="20"></label>
+    </p>
+
+    <p>
+      <label>Виберіть товари (можна декілька):<br>
+      <select name="products" multiple size="6">
+        <option value="notebook">Ноутбук</option>
+        <option value="phone">Смартфон</option>
+        <option value="headphones">Навушники</option>
+        <option value="mouse">Миша</option>
+        <option value="keyboard">Клавіатура</option>
+        <option value="monitor">Монітор</option>
+      </select>
+      </label>
+    </p>
+
+    <p>
+      Коментарі до замовлення:<br>
+      <textarea name="comments" rows="4" cols="60"></textarea>
+    </p>
+
+    <p>
+      Вид оплати:<br>
+      <label><input type="radio" name="paytype" value="cash" > Готівковий</label>
+      <label><input type="radio" name="paytype" value="noncash"> Безготівковий</label>
+    </p>
+
+    <p>
+      Яку додаткову інформацію бажаєте одержати:<br>
+      <label><input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку</label><br>
+      <label><input type="checkbox" name="info_payments" value="yes"> Список останніх виплат по рахунку</label>
+    </p>
+
+    <p>
+      <input type="submit" value="Відправити замовлення">
+      <input type="reset" value="Очистити">
+    </p>
+  </form>
+</body>
+</html>

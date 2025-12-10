@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Lab07 — Анкета </title>
+</head>
+<body>
+  <h2>Завдання: Анкета для заповнення</h2>
+
+  <form action="ShelegedaLab7.htm" method="get" target="_blank">
+    <p>
+      <label>Прізвище, Ім'я, По батькові:<br>
+      <input type="text" name="fio" size="60" maxlength="120"></label>
+    </p>
+
+    <p>
+      Стать:
+      <label><input type="radio" name="gender" value="male"> Чоловіча</label>
+      <label><input type="radio" name="gender" value="female"> Жіноча</label>
+    </p>
+
+    <p>
+      Дата народження: <input type="date" name="bdate">
+    </p>
+
+    <p>
+      Адреса:<br>
+      <textarea name="address" rows="4" cols="60"></textarea>
+    </p>
+
+    <p>
+      Контактний телефон: <input type="tel" name="phone" size="20">
+    </p>
+
+    <p>
+      Електронна пошта: <input type="email" name="email" size="40">
+    </p>
+
+    <p>
+      Область наукових інтересів:<br>
+      <label><input type="checkbox" name="d1" value="web"> WEB-програмування</label><br>
+      <label><input type="checkbox" name="d2" value="eldinam"> Технічна електродинаміка</label><br>
+      <label><input type="checkbox" name="d3" value="math"> Математика</label>
+    </p>
+
+    <p>
+      Коротко про себе:<br>
+      <textarea name="about" rows="6" cols="60"></textarea>
+    </p>
+
+    <p>
+      <input type="submit" value="Відправити анкету">
+      <input type="reset" value="Очистити">
+    </p>
+  </form>
+</body>
+</html>
